@@ -4,8 +4,13 @@
   "version": "v2.0.0",
   "commit_sha": "2f743aa2536adc69f9b7bf9477ee8c7938d2fa48",
   "url": "https://github.com/clowdhaus/aws-lambda-code-signing-action",
-  "policy_sha": "d636be7e43ef829af6e853da6b3c7566db9f72fe",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
   "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
   "test_agent_version": "2",
-  "harden_agent_version": "2"
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/clowdhaus/aws-lambda-code-signing-action/v2.0.0/sha256-8d3ba26f0a4d5a11ed5f90cf06a145214569ea5dce0d92bd533417d63a46fdd7.tar.gz",
+    "sha256": "8d3ba26f0a4d5a11ed5f90cf06a145214569ea5dce0d92bd533417d63a46fdd7",
+    "size_bytes": 327487
+  }
 }
